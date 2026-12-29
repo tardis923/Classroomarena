@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<script>window.ARENA_BUILD="2026-11-23b";</script>
+<script>window.ARENA_BUILD="2026-11-23c";</script>
 <title>团队合作知识闯关 · 进阶版</title>
 <style>
 /* ================= 基础 ================= */
@@ -116,6 +116,10 @@ body { font-family: "Microsoft YaHei", "PingFang SC", sans-serif; touch-action: 
 .cardBody { flex: 1 1 auto; overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch; }
 .cardFoot { flex: 0 0 auto; padding-top: 12px; }
 .cardFoot .bigBtn, .cardFoot .resBtns { margin-top: 0; }
+/* 选关首页：当前版本号 + 触屏刷新（一体机无键盘） */
+.appVer { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 12px; font-size: 16px; color: #b9a9f0; letter-spacing: 1px; }
+.appVer .reloadBtn { border: none; border-radius: 10px; background: #4a3f74; color: #fff; font-size: 16px; padding: 7px 16px; cursor: pointer; font-family: inherit; letter-spacing: 1px; }
+.appVer .reloadBtn:active { background: #6553a0; }
 .card h1 { font-size: 40px; font-weight: 700; text-align: center; margin-bottom: 4px; }
 .card .sub { font-size: 18px; color: #b9aed6; text-align: center; margin-bottom: 12px; line-height: 1.5; }
 
@@ -331,6 +335,10 @@ body.adminOnly #overlay { background: transparent !important; backdrop-filter: n
         <button id="btnStart" class="bigBtn">开 始 战 斗</button>
         <button id="btnToArena" class="bigBtn ghost gone">先去「热身赛」通关攒星尘 →</button>
         <a href="index.html" style="display:block;text-align:center;margin-top:14px;color:#b9a9f0;font-size:24px;text-decoration:none">← 返回星图首页</a>
+        <div class="appVer">
+          <span id="homeBuild"></span>
+          <button type="button" class="reloadBtn" id="btnReload">刷新到最新版</button>
+        </div>
 
       </div>
     </div>
@@ -5312,7 +5320,19 @@ newBattle();
 parkBattle();                                 // 设置页期间只做画面预览
 fit();
 syncEnergyUI();                               // 星尘门票状态
-document.getElementById("buildTag").textContent = "构建版本 " + (window.ARENA_BUILD || "未知") + " · 若一体机显示旧日期请强制刷新";
+document.getElementById("buildTag").textContent = "构建版本 " + (window.ARENA_BUILD || "未知") + " · 版本旧了点首页「刷新到最新版」（一体机不用键盘）";
+  /* 点击「刷新到最新版」：带时间戳重载，绕过浏览器缓存；一体机无键盘也能更新 */
+  function hardReload() {
+    try { if (window.FS && FS.keepOnNav) FS.keepOnNav(); } catch (e) { }
+    try { location.replace(location.pathname + "?v=" + Date.now()); }
+    catch (e) { location.reload(); }
+  }
+  (function () {
+    var hb = document.getElementById("homeBuild");
+    if (hb) hb.textContent = "当前版本 " + (window.ARENA_BUILD || "未知");
+    var rb = document.getElementById("btnReload");
+    if (rb) rb.addEventListener("click", hardReload);
+  })();
 
 document.getElementById('btnStart').addEventListener('click', startBattle);
 document.getElementById('btnAgain').addEventListener('click', startBattle);
