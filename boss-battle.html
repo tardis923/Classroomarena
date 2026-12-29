@@ -6,7 +6,7 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
-<script>window.ARENA_BUILD="2026-11-23c";</script>
+<script>window.ARENA_BUILD="2026-11-23d";</script>
 <title>团队合作知识闯关 · 进阶版</title>
 <style>
 /* ================= 基础 ================= */
@@ -757,62 +757,62 @@ var HERO_TEAMS = {
 };
 /* 每位 Boss：名字 / 执念 / 颜色 / 形态 / 大招类型 / 专属机制 / 台词 / 题库 / 难度系数 */
 var HERO_BOSSES = [
-  { id:6, key:'widow', name:'黑寡妇', title:'影之控制', subj:'safe', hpMul:4.0, atkMul:1.9, tier:0,
+  { id:6, key:'widow', name:'黑寡妇', title:'影之控制', subj:'math', hpMul:4.0, atkMul:1.9, tier:0,
     ob:'被放大的控制欲', body:'#3a3f52', dark:'#1e2230', horn:'#e0483c', eye:'#ff6a5a', form:'human', ult:'web', mech:'dodge',
     intro:'碎片钻进黑寡妇心里 —— 她想把所有事都攥在手里，连你们也不放过。',
     outro:'树叶变绿，她轻轻放下手腕：「原来不用控制，也能信任同伴。」',
     lines:{ enter:'你们太小了，掌控不了这力量。', mid:['别急，想清楚再动。','太慢了。','我在看着你。'], ult:'网已经张好了。', wake:'原来不用控制，也能信任同伴。' } },
-  { id:7, key:'hawkeye', name:'鹰眼', title:'完美瞄准', subj:'math', hpMul:4.3, atkMul:2.0, tier:0,
+  { id:7, key:'hawkeye', name:'鹰眼', title:'完美瞄准', subj:'chinese', hpMul:4.3, atkMul:2.0, tier:0,
     ob:'被放大的完美主义', body:'#5a4a86', dark:'#322a5e', horn:'#d8c26a', eye:'#ffe08a', form:'human', ult:'arrows', mech:'mark',
     intro:'鹰眼的箭不再为守护而发 —— 他觉得不够准的人，不配持有星核。',
     outro:'他放下长弓：「精准不是用来挑人的，是用来保护人的。」',
     lines:{ enter:'不够准的人，不配拿星核。', mid:['再瞄一次。','你的答案偏了。','稳住。'], ult:'锁定目标——就是你。', wake:'精准不是用来挑人的，是保护人的。' } },
-  { id:8, key:'spider', name:'蜘蛛侠', title:'独自承担', subj:'safe', hpMul:4.6, atkMul:2.1, tier:1,
+  { id:8, key:'spider', name:'蜘蛛侠', title:'独自承担', subj:'english', hpMul:4.6, atkMul:2.1, tier:1,
     ob:'被放大的责任感', body:'#c43a4a', dark:'#1e3a8a', horn:'#3a5ac8', eye:'#d8f0ff', form:'human', ult:'swing', mech:'sense',
     intro:'蜘蛛侠想一个人扛下所有 —— 他把你们推开，说「我来就好」。',
     outro:'他终于松手：「能力越大，越要学会让别人一起扛。」',
     lines:{ enter:'别过来，我一个人能扛！', mid:['我来就好！','你们退后！','快答，别让我分心！'], ult:'承担责任的是我——蛛丝来了！', wake:'能力越大，越要学会让别人一起扛。' } },
-  { id:9, key:'yondu', name:'勇度', title:'遥控飞箭', subj:'english', hpMul:4.9, atkMul:2.2, tier:1,
+  { id:9, key:'yondu', name:'勇度', title:'遥控飞箭', subj:'safe', hpMul:4.9, atkMul:2.2, tier:1,
     ob:'被放大的控制欲', body:'#3a6a8a', dark:'#1e3a52', horn:'#d85a4a', eye:'#8fe0ff', form:'human', ult:'yaka', mech:'window',
     intro:'勇度的口哨声变得尖锐 —— 他想把飞箭和学生都攥在手里。',
     outro:'他放下口哨：「原来不用攥着，他也会留下来。」',
     lines:{ enter:'我的箭，从不落空——连自己人都逃不掉。', mid:['口哨一响，你就是靶子。','别跑，跑不掉。','和当年那小子一样倔。'], ult:'听好了——这才叫真正的箭雨。', wake:'原来不用攥着，他也会留下来。' } },
-  { id:10, key:'panther', name:'黑豹', title:'排外守护', subj:'chinese', hpMul:5.2, atkMul:2.3, tier:1,
+  { id:10, key:'panther', name:'黑豹', title:'排外守护', subj:'math', hpMul:5.2, atkMul:2.3, tier:1,
     ob:'被放大的守护本能', body:'#2a2a34', dark:'#14141e', horn:'#c0c8d4', eye:'#bfe4ff', form:'human', ult:'pounce', mech:'absorb',
     intro:'黑豹把星核当成瓦坎达的私产 —— 他不允许任何人碰它。',
     outro:'他摘下面罩：「守护不是关上门，是打开门。」',
     lines:{ enter:'星核属于瓦坎达，外人退下。', mid:['这不是你们该碰的。','守好你的位置。','振金不认外来者。'], ult:'让它见识真正的守护。', wake:'守护不是关上门，是打开门。' } },
-  { id:11, key:'captain', name:'美国队长', title:'秩序纪律', subj:'safe', hpMul:5.5, atkMul:2.4, tier:1,
+  { id:11, key:'captain', name:'美国队长', title:'秩序纪律', subj:'chinese', hpMul:5.5, atkMul:2.4, tier:1,
     ob:'被放大的秩序感', body:'#3a5a9a', dark:'#1e3058', horn:'#d8c26a', eye:'#e8f0ff', form:'human', ult:'shields', mech:'guard',
     intro:'美队觉得学生太散漫 —— 他要用盾牌把所有人「管好」。',
     outro:'他放下盾：「纪律是保护，不是命令。」',
     lines:{ enter:'散漫的队伍，赢不了这场仗。', mid:['守规矩！','按秩序来！','你们配合得太糟。'], ult:'盾牌——举起来！', wake:'纪律是保护，不是命令。' } },
-  { id:12, key:'iron', name:'钢铁侠', title:'科技自负', subj:'math', hpMul:5.8, atkMul:2.5, tier:2,
+  { id:12, key:'iron', name:'钢铁侠', title:'科技自负', subj:'english', hpMul:5.8, atkMul:2.5, tier:2,
     ob:'被放大的科技自负', body:'#c85a3a', dark:'#8a3020', horn:'#f0c84a', eye:'#8fe0ff', form:'human', ult:'missiles', mech:'armor',
     intro:'钢铁侠觉得靠学生的脑子太慢 —— 他要证明战甲才是一切。',
     outro:'他掀开面甲：「最厉害的装备，是四个人的脑子。」',
     lines:{ enter:'靠你们的脑子？太慢了。', mid:['计算完毕，结论：你们不行。','快一点。','我有更好的方案。'], ult:'全弹齐射，看好了！', wake:'最厉害的装备，是四个人的脑子。' } },
-  { id:13, key:'thor', name:'雷神', title:'荣耀傲慢', subj:'chinese', hpMul:6.1, atkMul:2.6, tier:2,
+  { id:13, key:'thor', name:'雷神', title:'荣耀傲慢', subj:'safe', hpMul:6.1, atkMul:2.6, tier:2,
     ob:'被放大的荣耀感', body:'#8a6a4a', dark:'#50381e', horn:'#d8d8e8', eye:'#bfe8ff', form:'human', ult:'rainbow', mech:'storm',
     intro:'雷神认为只有强者才配持有星核 —— 他要学生先证明自己。',
     outro:'他收起锤子：「荣耀不是打赢，是带大家一起赢。」',
     lines:{ enter:'只有强者，才配持有星核！', mid:['你在颤抖。','拿出勇气！','不够，还不够！'], ult:'彩虹桥——开！', wake:'荣耀不是打赢，是带大家一起赢。' } },
-  { id:14, key:'hulk', name:'浩克', title:'愤怒', subj:'safe', hpMul:6.4, atkMul:2.7, tier:2,
+  { id:14, key:'hulk', name:'浩克', title:'愤怒', subj:'math', hpMul:6.4, atkMul:2.7, tier:2,
     ob:'被放大的愤怒', body:'#4a9a4a', dark:'#2a5a2a', horn:'#6aba6a', eye:'#ffe08a', form:'giant', ult:'quake', mech:'rage',
     intro:'浩克被碎片激怒 —— 越打越气，越气越猛，拦都拦不住。',
     outro:'他变回布朗：「生气解决不了问题，但你们做到了。」',
     lines:{ enter:'浩克……生气！星核……浩克的！', mid:['哼！','太弱了！','再打！'], ult:'浩克——砸！', wake:'生气解决不了问题，但你们做到了。' } },
-  { id:15, key:'witch', name:'绯红女巫', title:'悲伤失控', subj:'english', hpMul:6.7, atkMul:2.8, tier:2,
+  { id:15, key:'witch', name:'绯红女巫', title:'悲伤失控', subj:'chinese', hpMul:6.7, atkMul:2.8, tier:2,
     ob:'被放大的悲伤', body:'#9a3a4a', dark:'#5a1e2e', horn:'#e8788a', eye:'#ffb0c0', form:'human', ult:'chaos', mech:'chaos',
     intro:'女巫让所有人看不清 —— 她说看不清就不会痛。',
     outro:'幻象散去：「看清了，就不怕了。」',
     lines:{ enter:'你们也看见了……那个结局吗？', mid:['别看清楚。','看不清就不会痛。','走开。'], ult:'让一切……变得模糊！', wake:'看清了，就不怕了。' } },
-  { id:16, key:'strange', name:'奇异博士', title:'宿命论', subj:'math', hpMul:7.0, atkMul:2.9, tier:2,
+  { id:16, key:'strange', name:'奇异博士', title:'宿命论', subj:'english', hpMul:7.0, atkMul:2.9, tier:2,
     ob:'被放大的宿命感', body:'#8a4a3a', dark:'#502820', horn:'#f0c84a', eye:'#ffd88a', form:'human', ult:'rewind', mech:'rewind',
     intro:'奇异博士看见了自己的结局 —— 他把每一次努力都倒转回去。',
     outro:'他收起法阵：「未来不是看见的，是一题一题做出来的。」',
     lines:{ enter:'我看见过结局——你们会输。', mid:['多余的动作。','结局不会变。','放弃吧。'], ult:'时间，回到那一刻。', wake:'未来不是看见的，是一题一题做出来的。' } },
-  { id:17, key:'thanos', name:'灭霸', title:'无限宝石', subj:'chinese', hpMul:7.5, atkMul:3.0, tier:2,
+  { id:17, key:'thanos', name:'灭霸', title:'无限宝石', subj:'safe', hpMul:7.5, atkMul:3.0, tier:2,
     ob:'主动收集碎片，想统治宇宙', body:'#7a4a9a', dark:'#402858', horn:'#f0d84a', eye:'#ff9a6a', form:'giant', ult:'snap', mech:'gauntlet',
     intro:'最后一颗碎片落在灭霸手里 —— 他要凑齐宝石，让宇宙「平衡」。',
     outro:'宝石碎裂，星核终于完整 —— 你们证明了平衡不需要他。',
@@ -4484,9 +4484,12 @@ var STAGES = [
     intro: '魔君最后一击裂出十一枚影之碎片，第一枚钻进了一棵树 —— 它疯长成密林，认不出你们了。用学过的知识，把它叫醒！',
     outro: '树叶由暗转绿，大树缩回一棵小树苗 —— 它轻轻晃了晃枝头：「我是格鲁特。」本关由三（×）班同学设计。' }
 ];
+/* 四科题型循环规则：按关卡号 1→2→3→4→… 依次轮换 安全→数学→语文→英语
+   （难度另按关卡分档：1-4关三年级、5-10关四年级、11-14关五年级、15-17关六年级） */
+var SUBJ_LABEL = { safe: '安全知识', math: '数学口算', chinese: '语文知识', english: '英语单词' };
 /* 英雄篇 12 关自动追加（数据表在上方 HERO_BOSSES） */
 HERO_BOSSES.forEach(function (b) {
-  STAGES.push({ id:b.id, name:'第'+b.id+'关 · '+b.title, desc:b.subj+' · '+b.ob, subj:b.subj,
+  STAGES.push({ id:b.id, name:'第'+b.id+'关 · '+b.title, desc:(SUBJ_LABEL[b.subj] || b.subj) + ' · ' + b.ob, subj:b.subj,
     done:true, hpMul:b.hpMul, atkMul:b.atkMul, intro:b.intro, outro:b.outro });
 });
 function stageOf(id) { for (var i = 0; i < STAGES.length; i++) if (STAGES[i].id === id) return STAGES[i]; return STAGES[0]; }
@@ -4593,6 +4596,9 @@ function buildSetup() {
       }
     }
   }
+  /* 科目以关卡表为准：四科按关卡号循环，防止旧存档里的 subject 与新表不一致 */
+  var syncedSt = stageOf(CFG.stage);
+  if (syncedSt && CFG.subject !== syncedSt.subj) { CFG.subject = syncedSt.subj; saveCfg(); }
   /* 关卡选择：锁定状态按班级进度实时计算 */
   mkOpts('optStage', STAGES.map(function (s) {
     var closed = CFG.offStages.indexOf(s.id) >= 0;
